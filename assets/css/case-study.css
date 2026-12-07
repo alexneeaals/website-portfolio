@@ -132,3 +132,17 @@
   color: var(--muted);
   line-height: 1.45;
 }
+
+/* Keep each editorial pair aligned while retaining the original wide images. */
+[data-case-study="tastes-of-the-country"] .study-gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 40%;
+}
+[data-case-study="tastes-of-the-country"] #route .study-gallery img {
+  aspect-ratio: 4 / 3;
+}
+[data-case-study="tastes-of-the-country"] img[src$="/floor.jpg"] {
+  object-position: 64% center;
+}
