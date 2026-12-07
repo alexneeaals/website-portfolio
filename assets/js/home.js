@@ -76,25 +76,33 @@
 
   const services = select('#services');
   const serviceTemplate = select('#service-package');
-  const serviceList = select('.service-list');
+  const packages = select('#collaboration-packages');
+  const individual = select('#individual-services');
 
-  function renderServices() {
-    const copy = window.CONTENT?.[language]?.do;
-    if (!copy) return;
-    const open = [...serviceList.children].map((item) => item.open);
-    const rows = copy.items.slice(0, 5).map((item, index) => {
+  function renderServiceList(list, copy) {
+    const open = [...list.children].map((item) => item.open);
+    const rows = copy.items.map((item, index) => {
       const row = serviceTemplate.content.firstElementChild.cloneNode(true);
       row.open = open[index] ?? false;
       row.querySelector('.service-number').textContent = String(index + 1).padStart(2, '0');
       row.querySelector('.service-name').textContent = item.t;
       row.querySelector('.service-intro').textContent = item.d;
       row.querySelector('.service-included').textContent = copy.incLabel;
-      const parts = item.inc.map((part) => {
+      const parts = (item.stages || item.inc.map((part) => [null, part])).map(([title, description]) => {
         const entry = document.createElement('li');
-        entry.textContent = part;
+        if (title) {
+          const name = document.createElement('strong');
+          name.textContent = title;
+          entry.append(name, document.createTextNode(' — ' + description));
+        } else {
+          entry.textContent = description;
+        }
         return entry;
       });
-      row.querySelector('ul').append(...parts);
+      const stages = row.querySelector('.service-stages');
+      const items = item.stages ? stages : document.createElement('ul');
+      if (items !== stages) stages.replaceWith(items);
+      items.append(...parts);
       const [timeline, fee] = row.querySelectorAll('dl > div');
       timeline.querySelector('dt').textContent = copy.timeLabel;
       timeline.querySelector('dd').textContent = item.time;
@@ -102,15 +110,24 @@
       fee.querySelector('dd').textContent = item.price;
       row.querySelector('a[href="#contact"]').textContent = copy.cta;
 
-      if (item.link) {
-        const more = row.querySelector('.service-more');
-        more.href = item.link;
-        more.textContent = item.linkLabel || copy.more;
-        more.hidden = false;
-      }
       return row;
     });
-    serviceList.replaceChildren(...rows);
+    list.replaceChildren(...rows);
+  }
+
+  function renderServices() {
+    const previousServices = window.CONTENT[language].do;
+    const [consultation, , , terrabook, direction] = previousServices.items;
+    const directionTitle = language === 'ru'
+      ? 'Режиссура спецпроекта или продукта, бренд-активации'
+      : 'Creative direction for special projects, products and brand activations';
+
+    renderServiceList(packages, window.homeContent.packages[language]);
+    renderServiceList(individual, {
+      ...previousServices,
+      items: [consultation, terrabook, { ...direction, t: directionTitle }]
+    });
+    select('.service-international').hidden = language !== 'en';
     services.hidden = false;
   }
 

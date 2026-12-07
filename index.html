@@ -21,10 +21,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..650&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/home.css?v=brand-services-2">
   <script defer src="assets/js/content.js"></script>
-  <script defer src="assets/js/home-content.js"></script>
-  <script defer src="assets/js/home.js"></script>
+  <script defer src="assets/js/home-content.js?v=brand-services-4"></script>
+  <script defer src="assets/js/home.js?v=brand-services-2"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main" data-copy="skip">К содержанию</a>
@@ -48,8 +48,8 @@
     <section class="hero shell" aria-labelledby="home-title">
       <div class="hero-content">
         <div class="hero-intro">
-          <p class="hero-label" data-copy="studio">Независимое креативное агентство</p>
-          <p data-copy="intro">Создаю бренды, места и события, которые запоминаются.</p>
+          <p class="hero-label" data-copy="studio">Внешний бренд-директор</p>
+          <p><span data-copy="intro">Создаю и запускаю продукты.</span><span data-copy="introManagement">Управляю брендом и командой,</span><span data-copy="introBusiness">пока вы развиваете бизнес.</span></p>
         </div>
         <h1 id="home-title"><span data-copy="heroFirstName">Александра</span><br><span data-copy="heroLastName">Николаева</span></h1>
         <a class="hero-jump" href="#work" data-copy="viewWork">Смотреть проекты</a>
@@ -58,7 +58,7 @@
         <div class="portrait-image"><img src="assets/img/home/alexandra.webp" alt="Александра Николаева за работой" data-alt="portrait" fetchpriority="high"></div>
         <figcaption>
           <strong data-copy="name">Александра Николаева</strong>
-          <span data-copy="role">Креативный продюсер и стратег бренд-опыта</span>
+          <span data-copy="role">Внешний бренд-директор и креативный продюсер</span>
         </figcaption>
       </figure>
     </section>
@@ -86,7 +86,7 @@
             <span class="film-title">MENOK SPA</span>
             <div class="controls">
               <button type="button" class="control prev" aria-label="Предыдущий проект" data-label="previous">←</button>
-              <span class="counter" aria-hidden="true">01 / 06</span>
+              <span class="counter" aria-hidden="true">01 / 07</span>
               <button type="button" class="control next" aria-label="Следующий проект" data-label="next">→</button>
             </div>
             <a class="case-link" href="projects/menok-spa.html" data-copy="caseLink">Смотреть кейс</a>
@@ -97,7 +97,7 @@
       <div class="archive shell" id="archive">
         <div class="archive-heading">
           <h3 data-copy="archive">Все проекты</h3>
-          <span class="archive-count" aria-live="polite" aria-atomic="true">12</span>
+          <span class="archive-count" aria-live="polite" aria-atomic="true">13</span>
         </div>
         <div class="project-filters" role="group" aria-label="Фильтр проектов" data-label="projectFilter" hidden>
           <button type="button" data-filter="all" aria-pressed="true" data-copy="filterAll">Все</button>
@@ -108,6 +108,7 @@
         <div class="project-index">
           <a href="projects/menok-spa.html">MENOK SPA</a>
           <a href="projects/rebirth-forum.html">RE:BIRTH</a>
+          <a href="projects/tastes-of-the-country.html">Вкусы страны</a>
           <a href="projects/rodnoe.html">Родное</a>
           <a href="projects/accessories-era.html">Thomas Münz</a>
           <a href="projects/rose-stone.html">Rosé &amp; Stone</a>
@@ -125,7 +126,7 @@
     <section class="approach shell" id="approach" aria-labelledby="approach-title">
       <p class="eyebrow" data-copy="navApproach">Подход</p>
       <div>
-        <h2 id="approach-title" data-copy="approachTitle">Сначала — опыт человека.</h2>
+        <h2 id="approach-title" data-copy="approachTitle">Сначала — опыт и эмоции человека.</h2>
         <p class="approach-text" data-copy="approachText">Начинаю с того, что человек почувствует и сделает. Затем перевожу этот сценарий в бренд, пространство и коммуникацию. Собираю команду под задачу и веду проект от идеи до запуска.</p>
         <dl class="metrics">
           <div><dt>7+</dt><dd data-copy="years">лет опыта</dd></div>
@@ -140,7 +141,20 @@
         <p class="eyebrow" data-copy="navServices">Услуги</p>
         <h2 id="services-title" data-copy="servicesTitle">Направления работы</h2>
       </div>
-      <div class="service-list"></div>
+      <dl class="service-directions">
+        <div><dt data-copy="physicalTitle">Товары и FMCG</dt><dd data-copy="physicalText">Ассортимент, позиционирование, упаковка и запуск продаж.</dd></div>
+        <div><dt data-copy="digitalTitle">Цифровые продукты</dt><dd data-copy="digitalText">Курсы, приложения и сервисы. От методологии и прототипа до запуска.</dd></div>
+        <div><dt data-copy="experienceTitle">Места и события</dt><dd data-copy="experienceText">Недвижимость, туризм, отели и события. От концепции до сценария визита.</dd></div>
+      </dl>
+      <p class="service-international" lang="en" hidden data-copy="international"></p>
+      <div class="services-heading">
+        <h3 data-copy="packagesTitle">Форматы сотрудничества</h3>
+      </div>
+      <div class="service-list" id="collaboration-packages"></div>
+      <div class="services-heading">
+        <h3 data-copy="individualServices">Дополнительно</h3>
+      </div>
+      <div class="service-list" id="individual-services"></div>
     </section>
 
     <div class="brand-quote shell" id="brand-experience">
@@ -223,14 +237,14 @@
         <div class="service-scope">
           <p class="service-intro"></p>
           <p class="service-included"></p>
-          <ul></ul>
+          <ol class="service-stages"></ol>
         </div>
         <div class="service-side">
           <dl>
             <div><dt></dt><dd></dd></div>
             <div><dt></dt><dd></dd></div>
           </dl>
-          <div class="service-links"><a href="#contact"></a><a class="service-more" hidden></a></div>
+          <div class="service-links"><a href="#contact"></a></div>
         </div>
       </div>
     </details>

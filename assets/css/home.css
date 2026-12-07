@@ -49,6 +49,7 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 .hero-content { min-width: 0; container-type: inline-size; }
 .hero-intro { display: grid; grid-template-columns: minmax(110px, 1fr) 2.5fr; gap: 18px; align-items: start; }
 .hero-label { color: var(--muted); font-size: .875rem; line-height: 1.35; max-width: 16ch; }
+.hero-intro p:last-child span { display: block; text-wrap: pretty; }
 .hero-intro p:last-child { max-width: 31ch; font-size: clamp(1rem, 1.45vw, 1.375rem); letter-spacing: -.022em; line-height: 1.35; }
 .hero h1 { margin: clamp(38px, 5vw, 80px) 0 clamp(31px, 3.6vw, 61px) -.055em; font-size: clamp(5rem, 13vw, 13.3rem); letter-spacing: -.065em; line-height: .86; font-weight: 530; }
 :root:lang(ru) .hero h1 { font-size: min(17.8cqi, 10.5rem); line-height: .94; }
@@ -310,3 +311,17 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
   .brand-quote { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; gap: 24px; }
   .brand-quote-portrait { inset: 0 auto auto 0; }
 }
+
+.service-directions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 20px 36px;
+  padding-block: 0 clamp(28px, 5vw, 64px);
+}
+.service-directions dt { font-weight: 580; }
+.service-directions dd, .service-international { color: var(--muted); line-height: 1.45; }
+.service-directions dd { margin: 6px 0 0; max-width: 32ch; }
+.service-international { max-width: 65ch; margin-bottom: 30px; }
+.services-heading h3 { font-size: clamp(1.6rem, 3.2vw, 3rem); font-weight: 530; letter-spacing: -.05em; }
+.service-stages { margin: 10px 0 0; padding-inline-start: 1.25em; }
+.service-stages li + li { margin-top: 9px; }
