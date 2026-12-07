@@ -1336,6 +1336,79 @@ window.PROJECTS = [
   },
 
   {
+    "slug": "tastes-of-the-country",
+    "cat": "events",
+    "year": "2026",
+    "client": "Вкусы страны",
+    "clientEn": "Tastes of the Country",
+    "dir": "tastes-of-the-country",
+    "images": [
+      "hero.jpg",
+      "aprons.jpg",
+      "tasting.jpg",
+      "entrance.jpg",
+      "signs.jpg",
+      "floor.jpg"
+    ],
+    "ru": {
+      "title": "Вкусы страны",
+      "kicker": "Бренд и пространство гастрономической ярмарки",
+      "location": "Россия",
+      "summary": "Мобильная ярмарка знакомит гостей со вкусами российских регионов. Идея «Живём один раз» приглашает пробовать новое сегодня. Торговые ряды складываются в единый маршрут, а фотографии, региональные традиции и короткие факты превращают прогулку между прилавками в путешествие по стране.",
+      "task": "Разработать бренд мобильного гастрономического пространства и перенести его в оформление ярмарки.",
+      "challenge": "Связать отдельные ларьки одной историей и помочь гостю открыть для себя продукты разных регионов.",
+      "solution": "Входная арка обозначает начало маршрута. Указатели и напольные наклейки ведут к продуктам и дегустациям. Для путешествия по ярмарке предложен гастропаспорт со штампами, а для знакомства с регионами — фотографии и наклейки с интересными фактами.",
+      "result": "Разработаны фирменный стиль, навигация и сценарии взаимодействия с гостями. В концепцию вошли лотереи, гастробар, лаунж-зона и детская гастролаборатория, где можно пробовать и играть.",
+      "tags": [
+        "Нейминг",
+        "Стратегия",
+        "Брендинг",
+        "Экономика впечатлений",
+        "Оформление пространства"
+      ],
+      "captions": [
+        "Торговый павильон ярмарки",
+        "Фирменные фартуки",
+        "Дегустационный набор «Дары Адыгеи»",
+        "Вход на ярмарку",
+        "Указатели продуктов и дегустаций",
+        "Напольная навигация к бесплатной дегустации"
+      ],
+      "identity": "Фирменный стиль",
+      "route": "Навигация",
+      "metrics": []
+    },
+    "en": {
+      "title": "Tastes of the Country",
+      "kicker": "Brand identity and spatial design for a travelling food fair",
+      "location": "Russia",
+      "summary": "A travelling food fair introduces visitors to flavours from across Russia. Its theme, “You only live once”, invites people to try something new today. A single route connects the stalls, with photographs, local traditions and snippets of regional history turning a walk through the market into a journey across the country.",
+      "task": "Develop a brand for a travelling food fair and bring it into the physical market space.",
+      "challenge": "Connect individual stalls through one story and help visitors discover regional specialities along the way.",
+      "solution": "An entrance arch marks the start of the route. Signs and floor graphics guide visitors to stalls and tastings. The concept includes a food passport to collect stamps along the way, alongside photographs and stickers sharing facts about each region.",
+      "result": "The project brought together a visual identity, wayfinding and a programme of visitor activities. The concept includes prize draws, a food bar, a lounge and a children’s food lab for tasting and play.",
+      "tags": [
+        "Naming",
+        "Strategy",
+        "Branding",
+        "Experience design",
+        "Spatial design"
+      ],
+      "captions": [
+        "Market stall at the food fair",
+        "Branded aprons",
+        "Tasting selection from Adygea",
+        "Entrance to the fair",
+        "Signs for regional produce and tastings",
+        "Floor graphics pointing to a free tasting"
+      ],
+      "identity": "Visual identity",
+      "route": "Wayfinding",
+      "metrics": []
+    }
+  },
+
+  {
     slug: 'bagstory',
     cat: 'brands',
     year: '2026',
